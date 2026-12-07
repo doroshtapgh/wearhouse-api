@@ -1,0 +1,16 @@
+{
+  "bind": "127.0.0.1:8000",
+  "apiKey": null,
+  "modelsDir": "models",
+  "backgroundModel": {
+    "name": "rmbg-1.4-int8",
+    "file": "rmbg-1.4-int8.onnx"
+  },
+  "embeddingModel": {
+    "name": "fashion-clip-int8",
+    "file": "fashion-clip-vision-int8.onnx",
+    "dimension": 512
+  },
+  "maxImageBytes": 10485760,
+  "maxCandidates": 1000
+}

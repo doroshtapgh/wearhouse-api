@@ -1,6 +1,7 @@
+pub mod auth;
+pub mod background;
 pub mod compatibility;
 pub mod embeddings;
-pub mod background;
-pub mod system;
 pub mod error;
-
+pub mod images;
+pub mod system;
