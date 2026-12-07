@@ -1,0 +1,4 @@
+/target
+/models
+/.venv-export
+/.mypy_cache
